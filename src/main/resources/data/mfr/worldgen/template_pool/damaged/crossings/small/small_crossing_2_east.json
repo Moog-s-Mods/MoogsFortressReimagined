@@ -1,6 +1,6 @@
 {
   "name": "mfr:damaged/crossings/small/small_crossing_2_east",
-  "fallback": "minecraft:empty",
+  "fallback": "mfr:damaged/ends/junction_ends/junction_end",
   "elements": [
     {
       "weight": 1,

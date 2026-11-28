@@ -1,6 +1,6 @@
 {
   "name": "mfr:intact/crossings/small/small_crossing_2_west",
-  "fallback": "minecraft:empty",
+  "fallback": "mfr:intact/ends/junction_ends/junction_end",
   "elements": [
     {
       "weight": 1,

@@ -1,6 +1,6 @@
 {
   "name": "mfr:ruined/forks/roofless_fork_side_2_1",
-  "fallback": "minecraft:empty",
+  "fallback": "mfr:ruined/ends/junction_ends/junction_end",
   "elements": [
     {
       "weight": 1,
