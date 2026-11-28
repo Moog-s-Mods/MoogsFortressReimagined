@@ -447,6 +447,42 @@
         "projection": "rigid",
         "element_type": "moogs_structures:versioned_single_pool_element"
       }
+    },
+    {
+      "weight": 5,
+      "element": {
+        "element_type": "moogs_structures:versioned_single_pool_element",
+        "location": "mfr:1_21_0/intact/corridors/roofless_ramp_up_1",
+        "locations": {
+          "1.21-26.3": "mfr:1_21_0/intact/corridors/roofless_ramp_up_1"
+        },
+        "processors": "mfr:pillars",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 5,
+      "element": {
+        "element_type": "moogs_structures:versioned_single_pool_element",
+        "location": "mfr:1_21_0/intact/corridors/roofless_ramp_down_1",
+        "locations": {
+          "1.21-26.3": "mfr:1_21_0/intact/corridors/roofless_ramp_down_1"
+        },
+        "processors": "mfr:pillars",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 3,
+      "element": {
+        "element_type": "moogs_structures:versioned_single_pool_element",
+        "location": "mfr:1_21_0/intact/undercroft/lava_vault_1",
+        "locations": {
+          "1.21-26.3": "mfr:1_21_0/intact/undercroft/lava_vault_1"
+        },
+        "processors": "mfr:pillars",
+        "projection": "rigid"
+      }
     }
   ]
 }
