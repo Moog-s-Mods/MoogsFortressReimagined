@@ -26,6 +26,9 @@
       "fabric-resource-loader-v0": "*",
       "moogs_structures": ">=4.0.0"
     },
+    "suggests": {
+      "mns": "*"
+    },
     "custom": {
       "modmenu": {
         "links": {

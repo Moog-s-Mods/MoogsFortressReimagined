@@ -44,6 +44,11 @@
       {
         "id": "moogs_structures",
         "versions": ">=4.0.0"
+      },
+      {
+        "id": "mns",
+        "versions": "*",
+        "optional": true
       }
     ]
   }

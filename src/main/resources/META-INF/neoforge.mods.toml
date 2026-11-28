@@ -12,3 +12,10 @@ mandatory = true
 versionRange = "${structure_lib_version_range}"
 ordering = "NONE"
 side = "BOTH"
+
+[[dependencies.mfr]]
+modId = "mns"
+type = "optional"
+versionRange = "*"
+ordering = "AFTER"
+side = "BOTH"
