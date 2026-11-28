@@ -2,19 +2,27 @@
   "structures": [
     {
       "structure": "mfr:intact_fortress",
-      "weight": 1
+      "weight": 4
+    },
+    {
+      "structure": "mfr:damaged_fortress",
+      "weight": 9
+    },
+    {
+      "structure": "mfr:ruined_fortress",
+      "weight": 9
     }
   ],
   "placement": {
     "type": "moogs_structures:advanced_random_spread",
     "salt": 571903284,
-    "spacing": 174,
-    "separation": 114,
+    "spacing": 116,
+    "separation": 76,
     "when_replacing": {
       "modid": "mfr",
       "vanilla_key": "fortress",
-      "spacing": 45,
-      "separation": 18
+      "spacing": 30,
+      "separation": 12
     }
   }
 }
