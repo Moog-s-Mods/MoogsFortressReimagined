@@ -2,11 +2,14 @@
     "structures": {
         "mod_name": "Moog's Fortress Reimagined"
     },
+    "disables": [
+        "mns:mega_fortress"
+    ],
     "presets": [
         {
             "id": "replace_nether_fortress",
             "name": "Replace Nether Fortress",
-            "description": "Replace the vanilla nether fortress with Moog's intact, damaged and ruined fortresses, and Moog's Nether Structures' mega fortress too when that mod is installed. Its common chests use the vanilla nether fortress loot so mod loot injections still show up.",
+            "description": "Replace the vanilla nether fortress with Moog's intact, damaged and ruined fortresses. Its common chests use the vanilla nether fortress loot so mod loot injections still show up.",
             "default_enabled": true,
             "replacements": [
                 {
@@ -40,17 +43,6 @@
                         "inherit_spawn_overrides": true,
                         "redirect_locate": true,
                         "mirror_tags": true
-                    }
-                },
-                {
-                    "vanilla_key": "mega_fortress",
-                    "vanilla_structure": "mns:mega_fortress",
-                    "replacement_structure": "mfr:intact_fortress",
-                    "options": {
-                        "alias_lookups": false,
-                        "inherit_spawn_overrides": false,
-                        "redirect_locate": false,
-                        "mirror_tags": false
                     }
                 }
             ]
