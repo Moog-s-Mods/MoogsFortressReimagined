@@ -483,6 +483,78 @@
         "processors": "mfr:pillars",
         "projection": "rigid"
       }
+    },
+    {
+      "weight": 4,
+      "element": {
+        "element_type": "moogs_structures:versioned_single_pool_element",
+        "location": "mfr:1_21_0/intact/corridors/roofless_dip_1",
+        "locations": {
+          "1.21-26.3": "mfr:1_21_0/intact/corridors/roofless_dip_1"
+        },
+        "processors": "mfr:pillars",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 3,
+      "element": {
+        "element_type": "moogs_structures:versioned_single_pool_element",
+        "location": "mfr:1_21_0/intact/undercroft/lava_harbour_1",
+        "locations": {
+          "1.21-26.3": "mfr:1_21_0/intact/undercroft/lava_harbour_1"
+        },
+        "processors": "mfr:pillars",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 3,
+      "element": {
+        "element_type": "moogs_structures:versioned_single_pool_element",
+        "location": "mfr:1_21_0/intact/corridors/roofless_chain_lift_1",
+        "locations": {
+          "1.21-26.3": "mfr:1_21_0/intact/corridors/roofless_chain_lift_1"
+        },
+        "processors": "mfr:pillars",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 4,
+      "element": {
+        "element_type": "moogs_structures:versioned_single_pool_element",
+        "location": "mfr:1_21_0/intact/corridors/roofless_turret_1",
+        "locations": {
+          "1.21-26.3": "mfr:1_21_0/intact/corridors/roofless_turret_1"
+        },
+        "processors": "mfr:pillars",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 3,
+      "element": {
+        "element_type": "moogs_structures:versioned_single_pool_element",
+        "location": "mfr:1_21_0/intact/undercroft/crypt_1",
+        "locations": {
+          "1.21-26.3": "mfr:1_21_0/intact/undercroft/crypt_1"
+        },
+        "processors": "mfr:pillars",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "moogs_structures:versioned_single_pool_element",
+        "location": "mfr:1_21_0/intact/undercroft/keep_1",
+        "locations": {
+          "1.21-26.3": "mfr:1_21_0/intact/undercroft/keep_1"
+        },
+        "processors": "mfr:pillars",
+        "projection": "rigid"
+      }
     }
   ]
 }
