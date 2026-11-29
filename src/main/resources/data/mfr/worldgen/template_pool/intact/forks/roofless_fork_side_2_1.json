@@ -1,6 +1,6 @@
 {
   "name": "mfr:intact/forks/roofless_fork_side_2_1",
-  "fallback": "minecraft:empty",
+  "fallback": "mfr:intact/ends/junction_ends/junction_end",
   "elements": [
     {
       "weight": 1,
