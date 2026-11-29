@@ -16,13 +16,13 @@
   "placement": {
     "type": "moogs_structures:advanced_random_spread",
     "salt": 571903284,
-    "spacing": 116,
-    "separation": 76,
+    "spacing": 37,
+    "separation": 15,
     "when_replacing": {
       "modid": "mfr",
       "vanilla_key": "fortress",
-      "spacing": 30,
-      "separation": 12
+      "spacing": 26,
+      "separation": 10
     }
   }
 }
