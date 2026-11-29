@@ -27,6 +27,22 @@
     {
       "nbt_piece_name": "mfr:1_20_5/intact/crossings/large/large_crossing_west_straight_1",
       "never_spawn_more_than_this_many": 2
+    },
+    {
+      "nbt_piece_name": "mfr:1_20_0/intact/corridors/roofless_chain_lift_1",
+      "never_spawn_more_than_this_many": 2
+    },
+    {
+      "nbt_piece_name": "mfr:1_20_0/intact/towers/tower_top_2",
+      "never_spawn_more_than_this_many": 2
+    },
+    {
+      "nbt_piece_name": "mfr:1_20_5/intact/corridors/roofless_chain_lift_1",
+      "never_spawn_more_than_this_many": 2
+    },
+    {
+      "nbt_piece_name": "mfr:1_20_5/intact/towers/tower_top_2",
+      "never_spawn_more_than_this_many": 2
     }
   ]
 }
