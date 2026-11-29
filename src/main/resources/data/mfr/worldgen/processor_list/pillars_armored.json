@@ -1,17 +1,6 @@
 {
   "processors": [
     {
-      "processor_type": "moogs_structures:vanilla_loot_swap_processor",
-      "modid": "mfr",
-      "vanilla_key": "fortress",
-      "seed_strategy": "randomize",
-      "loot_table_mapping": {
-        "mfr:chests/intact/common": "minecraft:chests/nether_bridge",
-        "mfr:chests/damaged/common": "minecraft:chests/nether_bridge",
-        "mfr:chests/ruined/common": "minecraft:chests/nether_bridge"
-      }
-    },
-    {
       "processor_type": "moogs_structures:pillar_processor",
       "direction": "down",
       "pillar_length": 128,
