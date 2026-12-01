@@ -16,12 +16,16 @@
   "placement": {
     "type": "moogs_structures:advanced_random_spread",
     "salt": 571903284,
-    "spacing": 37,
+    "spacing": 29,
     "separation": 15,
+    "exclusion_zone": {
+      "other_set": "minecraft:nether_complexes",
+      "chunk_count": 8
+    },
     "when_replacing": {
       "modid": "mfr",
       "vanilla_key": "fortress",
-      "spacing": 26,
+      "spacing": 20,
       "separation": 10
     }
   }
