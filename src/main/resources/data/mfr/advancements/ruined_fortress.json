@@ -1,0 +1,41 @@
+{
+  "parent": "mfr:root",
+  "display": {
+    "icon": {
+      "item": "minecraft:cracked_nether_bricks",
+      "id": "minecraft:cracked_nether_bricks"
+    },
+    "title": {
+      "translate": "advancements.mfr.ruined_fortress.title",
+      "fallback": "Ruin your day"
+    },
+    "description": {
+      "translate": "advancements.mfr.ruined_fortress.description",
+      "fallback": "Discover a Ruined Fortress. It's seen better days"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "ruined_fortress": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mfr:ruined_fortress",
+            "structures": [
+              "mfr:ruined_fortress"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "ruined_fortress"
+    ]
+  ]
+}

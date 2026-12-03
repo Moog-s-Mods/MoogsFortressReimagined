@@ -1,0 +1,41 @@
+{
+  "parent": "mfr:ruined_fortress",
+  "display": {
+    "icon": {
+      "item": "minecraft:chiseled_nether_bricks",
+      "id": "minecraft:chiseled_nether_bricks"
+    },
+    "title": {
+      "translate": "advancements.mfr.damaged_fortress.title",
+      "fallback": "Some assembly required"
+    },
+    "description": {
+      "translate": "advancements.mfr.damaged_fortress.description",
+      "fallback": "Discover a Damaged Fortress, still standing, mostly"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "damaged_fortress": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mfr:damaged_fortress",
+            "structures": [
+              "mfr:damaged_fortress"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "damaged_fortress"
+    ]
+  ]
+}

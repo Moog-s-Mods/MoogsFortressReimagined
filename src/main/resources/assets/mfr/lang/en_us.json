@@ -6,5 +6,19 @@
   "mfr.kofi": "Ko-fi",
   "mfr.curseforge": "CurseForge",
   "mfr.modrinth": "Modrinth",
-  "filled_map.mfr.intact_fortress_map": "Intact Fortress Map"
+  "filled_map.mfr.intact_fortress_map": "Intact Fortress Map",
+  "advancements.mfr.root.title": "Fort-unate find",
+  "advancements.mfr.root.description": "Discover one of Moog's reimagined Nether fortresses",
+  "advancements.mfr.ruined_fortress.title": "Ruin your day",
+  "advancements.mfr.ruined_fortress.description": "Discover a Ruined Fortress. It's seen better days",
+  "advancements.mfr.damaged_fortress.title": "Some assembly required",
+  "advancements.mfr.damaged_fortress.description": "Discover a Damaged Fortress, still standing, mostly",
+  "advancements.mfr.intact_fortress.title": "Not a scratch on it",
+  "advancements.mfr.intact_fortress.description": "Discover an Intact Fortress, the rarest and best defended",
+  "advancements.mfr.intact_treasure.title": "Loot, there it is",
+  "advancements.mfr.intact_treasure.description": "Open a treasure chest in an Intact Fortress",
+  "advancements.mfr.gold_treasure.title": "Knew it, should've brought apples",
+  "advancements.mfr.gold_treasure.description": "Open one of an Intact Fortress's gold treasure chests",
+  "advancements.mfr.all_fortresses.title": "Before and after",
+  "advancements.mfr.all_fortresses.description": "Discover all three fortresses: ruined, damaged and intact"
 }

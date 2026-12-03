@@ -1,0 +1,76 @@
+{
+  "parent": "mfr:intact_fortress",
+  "display": {
+    "icon": {
+      "item": "minecraft:blaze_rod",
+      "id": "minecraft:blaze_rod"
+    },
+    "title": {
+      "translate": "advancements.mfr.all_fortresses.title",
+      "fallback": "Before and after"
+    },
+    "description": {
+      "translate": "advancements.mfr.all_fortresses.description",
+      "fallback": "Discover all three fortresses: ruined, damaged and intact"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "ruined_fortress": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mfr:ruined_fortress",
+            "structures": [
+              "mfr:ruined_fortress"
+            ]
+          }
+        }
+      }
+    },
+    "damaged_fortress": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mfr:damaged_fortress",
+            "structures": [
+              "mfr:damaged_fortress"
+            ]
+          }
+        }
+      }
+    },
+    "intact_fortress": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mfr:intact_fortress",
+            "structures": [
+              "mfr:intact_fortress"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "ruined_fortress"
+    ],
+    [
+      "damaged_fortress"
+    ],
+    [
+      "intact_fortress"
+    ]
+  ],
+  "rewards": {
+    "experience": 100
+  }
+}

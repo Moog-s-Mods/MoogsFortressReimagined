@@ -1,0 +1,41 @@
+{
+  "parent": "mfr:damaged_fortress",
+  "display": {
+    "icon": {
+      "item": "minecraft:nether_brick_fence",
+      "id": "minecraft:nether_brick_fence"
+    },
+    "title": {
+      "translate": "advancements.mfr.intact_fortress.title",
+      "fallback": "Not a scratch on it"
+    },
+    "description": {
+      "translate": "advancements.mfr.intact_fortress.description",
+      "fallback": "Discover an Intact Fortress, the rarest and best defended"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "intact_fortress": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mfr:intact_fortress",
+            "structures": [
+              "mfr:intact_fortress"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "intact_fortress"
+    ]
+  ]
+}
