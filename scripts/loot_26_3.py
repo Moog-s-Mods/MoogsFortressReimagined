@@ -365,10 +365,24 @@ def map_item_for(destination):
     return MAP_ITEMS.get(tag)
 
 
-def with_map_steps(modifier):
-    """A plain minecraft:map's 26.3 modifier: each exploration_map gets its map item set before it
-    and only filled maps kept after it (26.3 writes the map onto the item it is given)."""
+def map_items_in(modifier):
+    """{destination: map item} for each exploration_map in a 26.3 modifier right after a set_item."""
     steps = modifier if isinstance(modifier, list) else [modifier]
+    found = {}
+    for before, f in zip(steps, steps[1:]):
+        if isinstance(before, dict) and isinstance(f, dict) and short(before.get("type")) == "set_item" \
+                and short(f.get("type")) == "exploration_map" and isinstance(f.get("destination"), str):
+            found[namespaced(f["destination"].lstrip("#"))] = before.get("item")
+    return found
+
+
+def with_map_steps(modifier, current=None):
+    """A plain minecraft:map's 26.3 modifier: each exploration_map gets its map item set before it
+    and only filled maps kept after it (26.3 writes the map onto the item it is given).
+    current: the entry's 26.3 modifier as the file has it. A destination MAP_ITEMS doesn't know keeps
+    the map item that already stands before it there (another mod's tag, set by that mod's run)."""
+    steps = modifier if isinstance(modifier, list) else [modifier]
+    known = map_items_in(current) if current is not None else {}
     out, has_item = [], False
     for f in steps:
         kind = short(f.get("type")) if isinstance(f, dict) else None
@@ -376,6 +390,8 @@ def with_map_steps(modifier):
             has_item = True
         if kind == "exploration_map" and not has_item:
             item = map_item_for(f.get("destination"))
+            if item is None and isinstance(f.get("destination"), str):
+                item = known.get(namespaced(f["destination"].lstrip("#")))
             if item is None:
                 R.problem(f"exploration_map on minecraft:map to {f.get('destination')}: on 26.3 a plain map "
                           f"stays blank, and vanilla has no map item for that destination, so the 26.3 form "
@@ -481,7 +497,7 @@ def with_new_keys(obj, extra=None, plain_map=False, gone=()):
         if k == "functions":
             m = new_function_list(v)
             if m is not None and plain_map:
-                m = with_map_steps(m)
+                m = with_map_steps(m, obj.get("modifier"))
             if m is not None:
                 out["modifier"] = m
         elif k == "conditions":

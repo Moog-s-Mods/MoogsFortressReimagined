@@ -481,6 +481,22 @@ class TreasureMap(unittest.TestCase):
             dict(MAP_NEW, destination="#mymod:on_tower_maps"), KEEP_FILLED])
         self.assertEqual(m.R.problems, [])
 
+    def test_a_map_item_already_in_the_file_is_kept_for_a_tag_map_items_lacks(self):
+        # MFR's copy run on another mod: that mod's tags aren't in MAP_ITEMS, but its files have the items
+        new = [{"type": "minecraft:set_item", "item": "minecraft:buried_treasure_map"},
+               dict(MAP_NEW, destination="#mymod:on_tower_maps"), KEEP_FILLED]
+        table = map_table(dict(MAP_OLD, destination="mymod:on_tower_maps"))
+        table["pools"][0]["entries"][0]["modifier"] = new
+        with tempfile.TemporaryDirectory() as tmp:
+            data = Path(tmp) / "data"
+            tag = data / "mymod" / "tags" / "worldgen" / "structure" / "on_tower_maps.json"
+            tag.parent.mkdir(parents=True)
+            tag.write_text('{"values": ["mymod:tower"]}', encoding="utf-8")
+            with mock.patch.object(m, "DATA_ROOT", data):
+                e = self.entry(table)
+        self.assertEqual(e["modifier"], new)
+        self.assertEqual(m.R.problems, [])
+
     def test_an_item_that_is_not_a_plain_map_is_left_alone(self):
         e = self.entry(map_table(MAP_OLD, name="minecraft:compass"))
         self.assertEqual(e["modifier"], MAP_NEW)
