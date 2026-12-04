@@ -1,0 +1,77 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:nether_bricks"
+    },
+    "title": {
+      "translate": "advancements.mfr.root.title",
+      "fallback": "Fort-unate find"
+    },
+    "description": {
+      "translate": "advancements.mfr.root.description",
+      "fallback": "Discover one of Moog's reimagined Nether fortresses"
+    },
+    "background": "minecraft:gui/advancements/backgrounds/nether",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "ruined_fortress": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mfr:ruined_fortress"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "damaged_fortress": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mfr:damaged_fortress"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "intact_fortress": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mfr:intact_fortress"
+              ]
+            }
+          }
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "ruined_fortress",
+      "damaged_fortress",
+      "intact_fortress"
+    ]
+  ]
+}

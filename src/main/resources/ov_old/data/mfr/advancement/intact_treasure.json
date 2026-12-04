@@ -1,0 +1,33 @@
+{
+  "parent": "mfr:intact_fortress",
+  "display": {
+    "icon": {
+      "id": "minecraft:netherite_ingot"
+    },
+    "title": {
+      "translate": "advancements.mfr.intact_treasure.title",
+      "fallback": "Loot, there it is"
+    },
+    "description": {
+      "translate": "advancements.mfr.intact_treasure.description",
+      "fallback": "Open a treasure chest in an Intact Fortress"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "loot": {
+      "trigger": "minecraft:player_generates_container_loot",
+      "conditions": {
+        "loot_table": "mfr:chests/intact/treasure"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "loot"
+    ]
+  ]
+}
