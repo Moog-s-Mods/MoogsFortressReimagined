@@ -434,13 +434,28 @@
       }
     },
     {
-      "weight": 5,
+      "weight": 3,
       "element": {
         "element_type": "moogs_structures:versioned_single_pool_element",
-        "location": "mfr:1_20_5/damaged/corridors/roofless_ramp_down_1",
+        "location": "mfr:1_20_5/damaged/undercroft/lava_vault_1",
         "locations": {
-          "1.20-1.20.4": "mfr:1_20_0/damaged/corridors/roofless_ramp_down_1",
-          "1.20.5-1.20.6": "mfr:1_20_5/damaged/corridors/roofless_ramp_down_1"
+          "1.20-1.20.4": "mfr:1_20_0/damaged/undercroft/lava_vault_1",
+          "1.20.5-1.20.6": "mfr:1_20_5/damaged/undercroft/lava_vault_1"
+        },
+        "processors": "mfr:pillars",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "moogs_structures:versioned_single_pool_element",
+        "location": "mfr:1_20_5/damaged/undercroft/keep_1",
+        "locations": {
+          "1.20-1.20.1": "mfr:1_20_0/damaged/undercroft/keep_1",
+          "1.20.2": "mfr:1_20_2/damaged/undercroft/keep_1",
+          "1.20.3-1.20.4": "mfr:1_20_3/damaged/undercroft/keep_1",
+          "1.20.5-1.20.6": "mfr:1_20_5/damaged/undercroft/keep_1"
         },
         "processors": "mfr:pillars",
         "projection": "rigid"
@@ -450,10 +465,76 @@
       "weight": 3,
       "element": {
         "element_type": "moogs_structures:versioned_single_pool_element",
-        "location": "mfr:1_20_5/damaged/undercroft/lava_vault_1",
+        "location": "mfr:1_20_5/damaged/undercroft/lava_harbour_1",
         "locations": {
-          "1.20-1.20.4": "mfr:1_20_0/damaged/undercroft/lava_vault_1",
-          "1.20.5-1.20.6": "mfr:1_20_5/damaged/undercroft/lava_vault_1"
+          "1.20-1.20.4": "mfr:1_20_0/damaged/undercroft/lava_harbour_1",
+          "1.20.5-1.20.6": "mfr:1_20_5/damaged/undercroft/lava_harbour_1"
+        },
+        "processors": "mfr:pillars",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 3,
+      "element": {
+        "element_type": "moogs_structures:versioned_single_pool_element",
+        "location": "mfr:1_20_5/damaged/corridors/roofless_chain_lift_1",
+        "locations": {
+          "1.20-1.20.4": "mfr:1_20_0/damaged/corridors/roofless_chain_lift_1",
+          "1.20.5-1.20.6": "mfr:1_20_5/damaged/corridors/roofless_chain_lift_1"
+        },
+        "processors": "mfr:pillars",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 4,
+      "element": {
+        "element_type": "moogs_structures:versioned_single_pool_element",
+        "location": "mfr:1_20_5/damaged/corridors/roofless_turret_1",
+        "locations": {
+          "1.20-1.20.4": "mfr:1_20_0/damaged/corridors/roofless_turret_1",
+          "1.20.5-1.20.6": "mfr:1_20_5/damaged/corridors/roofless_turret_1"
+        },
+        "processors": "mfr:pillars",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 3,
+      "element": {
+        "element_type": "moogs_structures:versioned_single_pool_element",
+        "location": "mfr:1_20_5/damaged/undercroft/crypt_1",
+        "locations": {
+          "1.20-1.20.1": "mfr:1_20_0/damaged/undercroft/crypt_1",
+          "1.20.2-1.20.4": "mfr:1_20_2/damaged/undercroft/crypt_1",
+          "1.20.5-1.20.6": "mfr:1_20_5/damaged/undercroft/crypt_1"
+        },
+        "processors": "mfr:pillars",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 4,
+      "element": {
+        "element_type": "moogs_structures:versioned_single_pool_element",
+        "location": "mfr:1_20_5/damaged/corridors/roofless_dip_1",
+        "locations": {
+          "1.20-1.20.4": "mfr:1_20_0/damaged/corridors/roofless_dip_1",
+          "1.20.5-1.20.6": "mfr:1_20_5/damaged/corridors/roofless_dip_1"
+        },
+        "processors": "mfr:pillars",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 4,
+      "element": {
+        "element_type": "moogs_structures:versioned_single_pool_element",
+        "location": "mfr:1_20_5/damaged/corridors/roofless_broken_span_1",
+        "locations": {
+          "1.20-1.20.4": "mfr:1_20_0/damaged/corridors/roofless_broken_span_1",
+          "1.20.5-1.20.6": "mfr:1_20_5/damaged/corridors/roofless_broken_span_1"
         },
         "processors": "mfr:pillars",
         "projection": "rigid"

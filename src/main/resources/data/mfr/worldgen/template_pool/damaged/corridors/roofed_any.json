@@ -301,6 +301,19 @@
         "processors": "mfr:pillars_blaze",
         "projection": "rigid"
       }
+    },
+    {
+      "weight": 5,
+      "element": {
+        "element_type": "moogs_structures:versioned_single_pool_element",
+        "location": "mfr:1_20_5/damaged/corridors/roofed_gatehouse_1",
+        "locations": {
+          "1.20-1.20.4": "mfr:1_20_0/damaged/corridors/roofed_gatehouse_1",
+          "1.20.5-1.20.6": "mfr:1_20_5/damaged/corridors/roofed_gatehouse_1"
+        },
+        "processors": "mfr:pillars",
+        "projection": "rigid"
+      }
     }
   ]
 }
