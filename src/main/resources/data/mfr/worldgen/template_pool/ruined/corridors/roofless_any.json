@@ -421,19 +421,6 @@
       }
     },
     {
-      "weight": 4,
-      "element": {
-        "element_type": "moogs_structures:versioned_single_pool_element",
-        "location": "mfr:1_20_5/ruined/corridors/roofless_broken_span_1",
-        "locations": {
-          "1.20-1.20.4": "mfr:1_20_0/ruined/corridors/roofless_broken_span_1",
-          "1.20.5-1.20.6": "mfr:1_20_5/ruined/corridors/roofless_broken_span_1"
-        },
-        "processors": "mfr:pillars",
-        "projection": "rigid"
-      }
-    },
-    {
       "weight": 5,
       "element": {
         "element_type": "moogs_structures:versioned_single_pool_element",
@@ -508,20 +495,6 @@
         "locations": {
           "1.20-1.20.4": "mfr:1_20_0/ruined/corridors/roofless_turret_1",
           "1.20.5-1.20.6": "mfr:1_20_5/ruined/corridors/roofless_turret_1"
-        },
-        "processors": "mfr:pillars",
-        "projection": "rigid"
-      }
-    },
-    {
-      "weight": 3,
-      "element": {
-        "element_type": "moogs_structures:versioned_single_pool_element",
-        "location": "mfr:1_20_5/ruined/undercroft/crypt_1",
-        "locations": {
-          "1.20-1.20.1": "mfr:1_20_0/ruined/undercroft/crypt_1",
-          "1.20.2-1.20.4": "mfr:1_20_2/ruined/undercroft/crypt_1",
-          "1.20.5-1.20.6": "mfr:1_20_5/ruined/undercroft/crypt_1"
         },
         "processors": "mfr:pillars",
         "projection": "rigid"
