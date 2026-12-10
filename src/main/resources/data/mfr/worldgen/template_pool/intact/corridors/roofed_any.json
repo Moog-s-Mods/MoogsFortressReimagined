@@ -285,7 +285,7 @@
       }
     },
     {
-      "weight": 16,
+      "weight": 28,
       "element": {
         "element_type": "moogs_structures:versioned_single_pool_element",
         "location": "mfr:1_21_9/intact/halls/forge_hall_1",
