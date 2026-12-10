@@ -458,7 +458,23 @@
           "1.21.9-26.3": "mfr:1_21_9/intact/corridors/roofless_ramp_up_1"
         },
         "processors": "mfr:pillars",
-        "projection": "rigid"
+        "projection": "rigid",
+        "enhanced_terrain_adaptation": {
+          "kernel_size": 16,
+          "kernel_distance": 8,
+          "top": "carve",
+          "bottom": "carve"
+        },
+        "adaptation_area": {
+          "columns": [
+            {"x": [0, 3], "z": [0, 6], "y": [17, 23]},
+            {"x": [4, 7], "z": [0, 6], "y": [17, 25]},
+            {"x": [8, 11], "z": [0, 6], "y": [19, 27]},
+            {"x": [12, 15], "z": [0, 6], "y": [21, 29]},
+            {"x": [16, 19], "z": [0, 6], "y": [23, 31]},
+            {"x": [20, 23], "z": [0, 6], "y": [25, 31]}
+          ]
+        }
       }
     },
     {
@@ -496,7 +512,12 @@
           "1.21.9-26.3": "mfr:1_21_9/intact/undercroft/lava_harbour_1"
         },
         "processors": "mfr:pillars",
-        "projection": "rigid"
+        "projection": "rigid",
+        "requires_liquid_below": {
+          "fluid": "minecraft:lava",
+          "min_fraction": 0.6,
+          "depth": 3
+        }
       }
     },
     {
