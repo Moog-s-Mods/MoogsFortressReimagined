@@ -27,6 +27,34 @@
     {
       "nbt_piece_name": "mfr:1_21_9/ruined/corridors/roofless_chain_lift_1",
       "never_spawn_more_than_this_many": 2
+    },
+    {
+      "nbt_piece_name": "mfr:1_21_0/ruined/corridors/roofless_dip_1",
+      "never_spawn_more_than_this_many": 3
+    },
+    {
+      "nbt_piece_name": "mfr:1_21_0/ruined/halls/forge_hall_1",
+      "never_spawn_more_than_this_many": 1
+    },
+    {
+      "nbt_piece_name": "mfr:1_21_0/ruined/undercroft/keep_1",
+      "never_spawn_more_than_this_many": 1
+    },
+    {
+      "nbt_piece_name": "mfr:1_21_4/ruined/halls/forge_hall_1",
+      "never_spawn_more_than_this_many": 1
+    },
+    {
+      "nbt_piece_name": "mfr:1_21_9/ruined/corridors/roofless_dip_1",
+      "never_spawn_more_than_this_many": 3
+    },
+    {
+      "nbt_piece_name": "mfr:1_21_9/ruined/halls/forge_hall_1",
+      "never_spawn_more_than_this_many": 1
+    },
+    {
+      "nbt_piece_name": "mfr:1_21_9/ruined/undercroft/keep_1",
+      "never_spawn_more_than_this_many": 1
     }
   ]
 }
