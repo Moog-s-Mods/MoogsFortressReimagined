@@ -285,19 +285,6 @@
       }
     },
     {
-      "weight": 6,
-      "element": {
-        "element_type": "moogs_structures:versioned_single_pool_element",
-        "location": "mfr:1_21_9/intact/corridors/roofed_underbelly_1",
-        "locations": {
-          "1.21-1.21.8": "mfr:1_21_0/intact/corridors/roofed_underbelly_1",
-          "1.21.9-26.3": "mfr:1_21_9/intact/corridors/roofed_underbelly_1"
-        },
-        "processors": "mfr:pillars",
-        "projection": "rigid"
-      }
-    },
-    {
       "weight": 4,
       "element": {
         "element_type": "moogs_structures:versioned_single_pool_element",
@@ -319,6 +306,19 @@
         "locations": {
           "1.21-1.21.8": "mfr:1_21_0/intact/corridors/roofed_gatehouse_1",
           "1.21.9-26.3": "mfr:1_21_9/intact/corridors/roofed_gatehouse_1"
+        },
+        "processors": "mfr:pillars",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 3,
+      "element": {
+        "element_type": "moogs_structures:versioned_single_pool_element",
+        "location": "mfr:1_21_9/intact/undercroft/crypt_1",
+        "locations": {
+          "1.21-1.21.8": "mfr:1_21_0/intact/undercroft/crypt_1",
+          "1.21.9-26.3": "mfr:1_21_9/intact/undercroft/crypt_1"
         },
         "processors": "mfr:pillars",
         "projection": "rigid"
