@@ -277,7 +277,7 @@
       }
     },
     {
-      "weight": 16,
+      "weight": 28,
       "element": {
         "element_type": "moogs_structures:versioned_single_pool_element",
         "location": "mfr:1_20_5/ruined/halls/forge_hall_1",
