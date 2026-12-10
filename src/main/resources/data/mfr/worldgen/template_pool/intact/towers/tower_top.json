@@ -19,10 +19,10 @@
       "weight": 3,
       "element": {
         "element_type": "moogs_structures:versioned_single_pool_element",
-        "location": "mfr:1_20_5/intact/towers/tower_top_2",
+        "location": "mfr:1_20_5/towers/tower_top_2",
         "locations": {
-          "1.20-1.20.4": "mfr:1_20_0/intact/towers/tower_top_2",
-          "1.20.5-1.20.6": "mfr:1_20_5/intact/towers/tower_top_2"
+          "1.20-1.20.4": "mfr:1_20_0/towers/tower_top_2",
+          "1.20.5-1.20.6": "mfr:1_20_5/towers/tower_top_2"
         },
         "processors": "mfr:pillars_brute",
         "projection": "rigid"

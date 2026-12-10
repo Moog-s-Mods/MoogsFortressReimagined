@@ -33,7 +33,7 @@
       "never_spawn_more_than_this_many": 2
     },
     {
-      "nbt_piece_name": "mfr:1_20_0/intact/towers/tower_top_2",
+      "nbt_piece_name": "mfr:1_20_0/towers/tower_top_2",
       "never_spawn_more_than_this_many": 2
     },
     {
@@ -41,7 +41,7 @@
       "never_spawn_more_than_this_many": 2
     },
     {
-      "nbt_piece_name": "mfr:1_20_5/intact/towers/tower_top_2",
+      "nbt_piece_name": "mfr:1_20_5/towers/tower_top_2",
       "never_spawn_more_than_this_many": 2
     }
   ]
