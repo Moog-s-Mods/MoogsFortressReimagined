@@ -475,7 +475,7 @@
       }
     },
     {
-      "weight": 4,
+      "weight": 8,
       "element": {
         "element_type": "moogs_structures:versioned_single_pool_element",
         "location": "mfr:1_20_5/intact/corridors/roofless_dip_1",
@@ -527,7 +527,7 @@
       }
     },
     {
-      "weight": 1,
+      "weight": 4,
       "element": {
         "element_type": "moogs_structures:versioned_single_pool_element",
         "location": "mfr:1_20_5/intact/undercroft/keep_1",
