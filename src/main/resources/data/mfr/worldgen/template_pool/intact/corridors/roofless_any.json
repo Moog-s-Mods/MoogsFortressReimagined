@@ -535,7 +535,18 @@
           "1.21.9-26.3": "mfr:1_21_9/intact/undercroft/keep_1"
         },
         "processors": "mfr:pillars",
-        "projection": "rigid"
+        "projection": "rigid",
+        "enhanced_terrain_adaptation": {
+          "kernel_size": 16,
+          "kernel_distance": 8,
+          "top": "carve",
+          "bottom": "carve",
+          "padding": {
+            "x": 4,
+            "z": 4,
+            "top": 32
+          }
+        }
       }
     }
   ]
