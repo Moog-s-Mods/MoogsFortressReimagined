@@ -25,7 +25,19 @@
       "never_spawn_more_than_this_many": 2
     },
     {
-      "nbt_piece_name": "mfr:1_21_0/intact/towers/tower_top_2",
+      "nbt_piece_name": "mfr:1_21_9/intact/corridors/roofless_chain_lift_1",
+      "never_spawn_more_than_this_many": 2
+    },
+    {
+      "nbt_piece_name": "mfr:1_21_0/towers/tower_top_2",
+      "never_spawn_more_than_this_many": 2
+    },
+    {
+      "nbt_piece_name": "mfr:1_21_6/towers/tower_top_2",
+      "never_spawn_more_than_this_many": 2
+    },
+    {
+      "nbt_piece_name": "mfr:1_21_9/towers/tower_top_2",
       "never_spawn_more_than_this_many": 2
     }
   ]
