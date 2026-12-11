@@ -445,6 +445,18 @@
         },
         "processors": "mfr:pillars_magma",
         "projection": "rigid",
+        "enhanced_terrain_adaptation": {
+          "kernel_size": 16,
+          "kernel_distance": 8,
+          "top": "carve",
+          "bottom": "carve"
+        },
+        "adaptation_area": {
+          "columns": [
+            {"x": [0, 26], "z": [0, 26], "y": [0, 57]},
+            {"x": [9, 17], "z": [27, 40], "y": [23, 35]}
+          ]
+        },
         "element_type": "moogs_structures:versioned_single_pool_element"
       }
     },
