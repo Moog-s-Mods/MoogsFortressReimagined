@@ -70,10 +70,6 @@
     "mfr:ruined/crossings/small/lower/small_crossing_south_lower",
     "mfr:ruined/crossings/small/lower/small_crossing_west_lower",
     "mfr:ruined/crossings/small/lower/small_crossing_north_lower",
-    "mfr:ruined/crossings/small/lower/small_crossing_east_lower",
-    "mfr:ruined/crossings/large/large_crossing_north",
-    "mfr:ruined/crossings/large/large_crossing_south",
-    "mfr:ruined/crossings/large/large_crossing_east",
-    "mfr:ruined/crossings/large/large_crossing_west"
+    "mfr:ruined/crossings/small/lower/small_crossing_east_lower"
   ]
 }

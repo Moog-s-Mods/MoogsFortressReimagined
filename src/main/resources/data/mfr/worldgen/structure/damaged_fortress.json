@@ -70,10 +70,6 @@
     "mfr:damaged/crossings/small/lower/small_crossing_south_lower",
     "mfr:damaged/crossings/small/lower/small_crossing_west_lower",
     "mfr:damaged/crossings/small/lower/small_crossing_north_lower",
-    "mfr:damaged/crossings/small/lower/small_crossing_east_lower",
-    "mfr:damaged/crossings/large/large_crossing_north",
-    "mfr:damaged/crossings/large/large_crossing_south",
-    "mfr:damaged/crossings/large/large_crossing_east",
-    "mfr:damaged/crossings/large/large_crossing_west"
+    "mfr:damaged/crossings/small/lower/small_crossing_east_lower"
   ]
 }

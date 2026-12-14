@@ -133,19 +133,6 @@
       }
     },
     {
-      "weight": 12,
-      "element": {
-        "location": "mfr:1_21_9/intact/crossings/large/large_crossing_west_straight_1",
-        "locations": {
-          "1.21-1.21.8": "mfr:1_21_0/intact/crossings/large/large_crossing_west_straight_1",
-          "1.21.9-26.3": "mfr:1_21_9/intact/crossings/large/large_crossing_west_straight_1"
-        },
-        "processors": "mfr:pillars",
-        "projection": "rigid",
-        "element_type": "moogs_structures:versioned_single_pool_element"
-      }
-    },
-    {
       "weight": 5,
       "element": {
         "location": "mfr:1_21_9/intact/staircases/staircase_lower_1",
@@ -433,7 +420,7 @@
       }
     },
     {
-      "weight": 3,
+      "weight": 4,
       "element": {
         "location": "mfr:1_21_9/intact/towers/tower_1",
         "locations": {
