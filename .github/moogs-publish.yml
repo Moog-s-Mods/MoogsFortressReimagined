@@ -18,9 +18,9 @@ platforms:
   modrinth:   { projectId: BKn4wrii, slug: mfr-moogs-fortress-reimagined }
 discord:
   embedColor: "#c20045"
-  avatarUrl: ""      # TODO: MFR avatar
+  avatarUrl: "https://i.moogsmods.com/images/404aa66eebb04211a92eb14f52a1d334.png"
   bannerUrl: ""      # TODO: MFR banner
-  thumbnailUrl: ""   # TODO: MFR thumbnail (square 64px)
+  thumbnailUrl: "https://i.moogsmods.com/images/404aa66eebb04211a92eb14f52a1d334.png"
   pingDefault: false
 # TODO: confirm dependency ids for the MFR pages (Moog's Structure Lib is required).
 dependencies:
