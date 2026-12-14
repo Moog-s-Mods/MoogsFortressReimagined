@@ -43,8 +43,6 @@
                 { "type": "minecraft:item", "name": "minecraft:tnt_minecart", "weight": 6 },
                 { "type": "minecraft:item", "name": "minecraft:fire_charge", "weight": 8,
                   "functions": [ { "function": "minecraft:set_count", "count": { "type": "minecraft:uniform", "min": 2, "max": 6 } } ] },
-                { "type": "minecraft:item", "name": "minecraft:fire_charge", "weight": 8,
-                  "functions": [ { "function": "minecraft:set_count", "count": { "type": "minecraft:uniform", "min": 2, "max": 8 } } ] },
                 { "type": "minecraft:item", "name": "minecraft:crying_obsidian", "weight": 6,
                   "functions": [ { "function": "minecraft:set_count", "count": { "type": "minecraft:uniform", "min": 1, "max": 4 } } ] },
                 { "type": "minecraft:item", "name": "minecraft:respawn_anchor", "weight": 3 },
