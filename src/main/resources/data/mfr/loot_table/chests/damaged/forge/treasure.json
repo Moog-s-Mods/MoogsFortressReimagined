@@ -143,7 +143,8 @@
           "weight": 4,
           "functions": [
             {
-              "function": "minecraft:enchant_randomly"
+              "function": "minecraft:enchant_randomly",
+              "options": "#minecraft:on_random_loot"
             },
             {
               "function": "minecraft:set_damage",
@@ -156,7 +157,8 @@
           ],
           "modifier": [
             {
-              "type": "minecraft:enchant_randomly"
+              "type": "minecraft:enchant_randomly",
+              "options": "#minecraft:on_random_loot"
             },
             {
               "type": "minecraft:set_damage",
@@ -174,7 +176,8 @@
           "weight": 3,
           "functions": [
             {
-              "function": "minecraft:enchant_randomly"
+              "function": "minecraft:enchant_randomly",
+              "options": "#minecraft:on_random_loot"
             },
             {
               "function": "minecraft:set_damage",
@@ -187,7 +190,8 @@
           ],
           "modifier": [
             {
-              "type": "minecraft:enchant_randomly"
+              "type": "minecraft:enchant_randomly",
+              "options": "#minecraft:on_random_loot"
             },
             {
               "type": "minecraft:set_damage",
@@ -205,7 +209,8 @@
           "weight": 3,
           "functions": [
             {
-              "function": "minecraft:enchant_randomly"
+              "function": "minecraft:enchant_randomly",
+              "options": "#minecraft:on_random_loot"
             },
             {
               "function": "minecraft:set_damage",
@@ -218,7 +223,8 @@
           ],
           "modifier": [
             {
-              "type": "minecraft:enchant_randomly"
+              "type": "minecraft:enchant_randomly",
+              "options": "#minecraft:on_random_loot"
             },
             {
               "type": "minecraft:set_damage",
@@ -236,7 +242,8 @@
           "weight": 2,
           "functions": [
             {
-              "function": "minecraft:enchant_randomly"
+              "function": "minecraft:enchant_randomly",
+              "options": "#minecraft:on_random_loot"
             },
             {
               "function": "minecraft:set_damage",
@@ -249,7 +256,8 @@
           ],
           "modifier": [
             {
-              "type": "minecraft:enchant_randomly"
+              "type": "minecraft:enchant_randomly",
+              "options": "#minecraft:on_random_loot"
             },
             {
               "type": "minecraft:set_damage",

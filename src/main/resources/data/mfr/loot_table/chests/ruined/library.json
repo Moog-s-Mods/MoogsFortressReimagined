@@ -95,6 +95,7 @@
           "functions": [
             {
               "function": "minecraft:enchant_with_levels",
+              "options": "#minecraft:on_random_loot",
               "levels": {
                 "type": "minecraft:uniform",
                 "min": 5,
@@ -104,6 +105,7 @@
           ],
           "modifier": {
             "type": "minecraft:enchant_with_levels",
+            "options": "#minecraft:on_random_loot",
             "levels": {
               "type": "minecraft:uniform",
               "min": 5,

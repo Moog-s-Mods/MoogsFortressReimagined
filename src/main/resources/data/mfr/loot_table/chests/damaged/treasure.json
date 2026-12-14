@@ -102,6 +102,7 @@
           "functions": [
             {
               "function": "minecraft:enchant_with_levels",
+              "options": "#minecraft:on_random_loot",
               "levels": {
                 "type": "minecraft:uniform",
                 "min": 15,
@@ -111,6 +112,7 @@
           ],
           "modifier": {
             "type": "minecraft:enchant_with_levels",
+            "options": "#minecraft:on_random_loot",
             "levels": {
               "type": "minecraft:uniform",
               "min": 15,
@@ -125,6 +127,7 @@
           "functions": [
             {
               "function": "minecraft:enchant_with_levels",
+              "options": "#minecraft:on_random_loot",
               "levels": {
                 "type": "minecraft:uniform",
                 "min": 15,
@@ -134,6 +137,7 @@
           ],
           "modifier": {
             "type": "minecraft:enchant_with_levels",
+            "options": "#minecraft:on_random_loot",
             "levels": {
               "type": "minecraft:uniform",
               "min": 15,
@@ -148,6 +152,7 @@
           "functions": [
             {
               "function": "minecraft:enchant_with_levels",
+              "options": "#minecraft:on_random_loot",
               "levels": {
                 "type": "minecraft:uniform",
                 "min": 15,
@@ -157,6 +162,7 @@
           ],
           "modifier": {
             "type": "minecraft:enchant_with_levels",
+            "options": "#minecraft:on_random_loot",
             "levels": {
               "type": "minecraft:uniform",
               "min": 15,
@@ -171,6 +177,7 @@
           "functions": [
             {
               "function": "minecraft:enchant_with_levels",
+              "options": "#minecraft:on_random_loot",
               "levels": {
                 "type": "minecraft:uniform",
                 "min": 15,
@@ -180,6 +187,7 @@
           ],
           "modifier": {
             "type": "minecraft:enchant_with_levels",
+            "options": "#minecraft:on_random_loot",
             "levels": {
               "type": "minecraft:uniform",
               "min": 15,
@@ -194,6 +202,7 @@
           "functions": [
             {
               "function": "minecraft:enchant_with_levels",
+              "options": "#minecraft:on_random_loot",
               "levels": {
                 "type": "minecraft:uniform",
                 "min": 15,
@@ -203,6 +212,7 @@
           ],
           "modifier": {
             "type": "minecraft:enchant_with_levels",
+            "options": "#minecraft:on_random_loot",
             "levels": {
               "type": "minecraft:uniform",
               "min": 15,
@@ -216,11 +226,13 @@
           "weight": 3,
           "functions": [
             {
-              "function": "minecraft:enchant_randomly"
+              "function": "minecraft:enchant_randomly",
+              "options": "#minecraft:on_random_loot"
             }
           ],
           "modifier": {
-            "type": "minecraft:enchant_randomly"
+            "type": "minecraft:enchant_randomly",
+            "options": "#minecraft:on_random_loot"
           }
         },
         {
@@ -229,11 +241,13 @@
           "weight": 2,
           "functions": [
             {
-              "function": "minecraft:enchant_randomly"
+              "function": "minecraft:enchant_randomly",
+              "options": "#minecraft:on_random_loot"
             }
           ],
           "modifier": {
-            "type": "minecraft:enchant_randomly"
+            "type": "minecraft:enchant_randomly",
+            "options": "#minecraft:on_random_loot"
           }
         },
         {
@@ -242,11 +256,13 @@
           "weight": 1,
           "functions": [
             {
-              "function": "minecraft:enchant_randomly"
+              "function": "minecraft:enchant_randomly",
+              "options": "#minecraft:on_random_loot"
             }
           ],
           "modifier": {
-            "type": "minecraft:enchant_randomly"
+            "type": "minecraft:enchant_randomly",
+            "options": "#minecraft:on_random_loot"
           }
         },
         {
@@ -255,11 +271,13 @@
           "weight": 1,
           "functions": [
             {
-              "function": "minecraft:enchant_randomly"
+              "function": "minecraft:enchant_randomly",
+              "options": "#minecraft:on_random_loot"
             }
           ],
           "modifier": {
-            "type": "minecraft:enchant_randomly"
+            "type": "minecraft:enchant_randomly",
+            "options": "#minecraft:on_random_loot"
           }
         }
       ]

@@ -157,11 +157,13 @@
           "weight": 6,
           "functions": [
             {
-              "function": "minecraft:enchant_randomly"
+              "function": "minecraft:enchant_randomly",
+              "options": "#minecraft:on_random_loot"
             }
           ],
           "modifier": {
-            "type": "minecraft:enchant_randomly"
+            "type": "minecraft:enchant_randomly",
+            "options": "#minecraft:on_random_loot"
           }
         },
         {
@@ -170,11 +172,13 @@
           "weight": 5,
           "functions": [
             {
-              "function": "minecraft:enchant_randomly"
+              "function": "minecraft:enchant_randomly",
+              "options": "#minecraft:on_random_loot"
             }
           ],
           "modifier": {
-            "type": "minecraft:enchant_randomly"
+            "type": "minecraft:enchant_randomly",
+            "options": "#minecraft:on_random_loot"
           }
         },
         {
