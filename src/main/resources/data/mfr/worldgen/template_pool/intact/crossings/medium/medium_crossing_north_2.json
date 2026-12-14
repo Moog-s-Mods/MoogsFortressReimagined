@@ -13,7 +13,23 @@
         },
         "processors": "mfr:pillars",
         "projection": "rigid",
-        "element_type": "moogs_structures:versioned_single_pool_element"
+        "element_type": "moogs_structures:versioned_single_pool_element",
+        "enhanced_terrain_adaptation": {
+          "kernel_size": 36,
+          "kernel_distance": 50,
+          "top": "carve",
+          "bottom": "none",
+          "padding": {
+            "bottom": 4
+          }
+        },
+        "adaptation_area": {
+          "columns": [
+            {"x": [8, 14], "z": [0, 22]},
+            {"x": [0, 22], "z": [8, 14]},
+            {"x": [4, 18], "z": [4, 18]}
+          ]
+        }
       }
     }
   ]

@@ -515,7 +515,16 @@
           "1.20.5-1.20.6": "mfr:1_20_5/damaged/undercroft/lava_harbour_1"
         },
         "processors": "mfr:pillars",
-        "projection": "rigid"
+        "projection": "rigid",
+        "enhanced_terrain_adaptation": {
+          "kernel_size": 36,
+          "kernel_distance": 50,
+          "top": "carve",
+          "bottom": "none",
+          "padding": {
+            "bottom": 4
+          }
+        }
       }
     },
     {
@@ -554,7 +563,22 @@
           "1.20.5-1.20.6": "mfr:1_20_5/damaged/corridors/roofless_dip_1"
         },
         "processors": "mfr:pillars",
-        "projection": "rigid"
+        "projection": "rigid",
+        "enhanced_terrain_adaptation": {
+          "kernel_size": 16,
+          "kernel_distance": 8,
+          "top": "carve",
+          "bottom": "carve",
+          "band": {
+            "bottom": 10,
+            "top": 23
+          }
+        },
+        "adaptation_area": {
+          "columns": [
+            {"x": [2, 45], "z": [0, 6]}
+          ]
+        }
       }
     }
   ]
