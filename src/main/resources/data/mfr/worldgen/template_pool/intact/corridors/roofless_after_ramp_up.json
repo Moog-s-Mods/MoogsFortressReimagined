@@ -446,15 +446,19 @@
         "processors": "mfr:pillars_magma",
         "projection": "rigid",
         "enhanced_terrain_adaptation": {
-          "kernel_size": 16,
-          "kernel_distance": 8,
+          "kernel_size": 36,
+          "kernel_distance": 50,
           "top": "carve",
-          "bottom": "carve"
+          "bottom": "none",
+          "padding": {
+            "bottom": 4
+          }
         },
         "adaptation_area": {
           "columns": [
-            {"x": [0, 26], "z": [0, 26], "y": [0, 57]},
-            {"x": [9, 17], "z": [27, 40], "y": [23, 35]}
+            {"x": [7, 19], "z": [0, 26]},
+            {"x": [0, 26], "z": [7, 19]},
+            {"x": [3, 23], "z": [3, 23]}
           ]
         },
         "element_type": "moogs_structures:versioned_single_pool_element"
@@ -475,17 +479,11 @@
           "kernel_size": 16,
           "kernel_distance": 8,
           "top": "carve",
-          "bottom": "carve"
-        },
-        "adaptation_area": {
-          "columns": [
-            {"x": [0, 3], "z": [0, 6], "y": [17, 23]},
-            {"x": [4, 7], "z": [0, 6], "y": [17, 25]},
-            {"x": [8, 11], "z": [0, 6], "y": [19, 27]},
-            {"x": [12, 15], "z": [0, 6], "y": [21, 29]},
-            {"x": [16, 19], "z": [0, 6], "y": [23, 31]},
-            {"x": [20, 23], "z": [0, 6], "y": [25, 31]}
-          ]
+          "bottom": "carve",
+          "band": {
+            "bottom": 17,
+            "top": 23
+          }
         }
       }
     },
@@ -504,17 +502,11 @@
           "kernel_size": 16,
           "kernel_distance": 8,
           "top": "carve",
-          "bottom": "carve"
-        },
-        "adaptation_area": {
-          "columns": [
-            {"x": [0, 3], "z": [0, 6], "y": [25, 31]},
-            {"x": [4, 7], "z": [0, 6], "y": [23, 31]},
-            {"x": [8, 11], "z": [0, 6], "y": [21, 29]},
-            {"x": [12, 15], "z": [0, 6], "y": [19, 27]},
-            {"x": [16, 19], "z": [0, 6], "y": [17, 25]},
-            {"x": [20, 23], "z": [0, 6], "y": [17, 23]}
-          ]
+          "bottom": "carve",
+          "band": {
+            "bottom": 17,
+            "top": 23
+          }
         }
       }
     },
@@ -554,12 +546,7 @@
           "1.20.5-1.20.6": "mfr:1_20_5/intact/undercroft/lava_harbour_1"
         },
         "processors": "mfr:pillars",
-        "projection": "rigid",
-        "requires_liquid_below": {
-          "fluid": "minecraft:lava",
-          "min_fraction": 0.6,
-          "depth": 3
-        }
+        "projection": "rigid"
       }
     },
     {
