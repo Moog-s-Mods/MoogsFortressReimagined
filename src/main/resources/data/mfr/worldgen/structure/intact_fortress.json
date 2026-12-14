@@ -70,10 +70,6 @@
     "mfr:intact/crossings/small/lower/small_crossing_south_lower",
     "mfr:intact/crossings/small/lower/small_crossing_west_lower",
     "mfr:intact/crossings/small/lower/small_crossing_north_lower",
-    "mfr:intact/crossings/small/lower/small_crossing_east_lower",
-    "mfr:intact/crossings/large/large_crossing_north",
-    "mfr:intact/crossings/large/large_crossing_south",
-    "mfr:intact/crossings/large/large_crossing_east",
-    "mfr:intact/crossings/large/large_crossing_west"
+    "mfr:intact/crossings/small/lower/small_crossing_east_lower"
   ]
 }
