@@ -29,12 +29,7 @@
               "count": 2,
               "add": false
             }
-          ],
-          "modifier": {
-            "type": "minecraft:set_count",
-            "count": 2,
-            "add": false
-          }
+          ]
         },
         {
           "type": "minecraft:item",
@@ -49,15 +44,7 @@
                 "max": 6
               }
             }
-          ],
-          "modifier": {
-            "type": "minecraft:set_count",
-            "count": {
-              "type": "minecraft:uniform",
-              "min": 2,
-              "max": 6
-            }
-          }
+          ]
         },
         {
           "type": "minecraft:item",
@@ -80,19 +67,6 @@
             {
               "function": "minecraft:enchant_randomly"
             }
-          ],
-          "modifier": [
-            {
-              "type": "minecraft:set_damage",
-              "damage": {
-                "type": "minecraft:uniform",
-                "min": 0.3,
-                "max": 0.8
-              }
-            },
-            {
-              "type": "minecraft:enchant_randomly"
-            }
           ]
         },
         {
@@ -110,19 +84,6 @@
             },
             {
               "function": "minecraft:enchant_randomly"
-            }
-          ],
-          "modifier": [
-            {
-              "type": "minecraft:set_damage",
-              "damage": {
-                "type": "minecraft:uniform",
-                "min": 0.3,
-                "max": 0.8
-              }
-            },
-            {
-              "type": "minecraft:enchant_randomly"
             }
           ]
         },
@@ -142,19 +103,6 @@
             {
               "function": "minecraft:enchant_randomly"
             }
-          ],
-          "modifier": [
-            {
-              "type": "minecraft:set_damage",
-              "damage": {
-                "type": "minecraft:uniform",
-                "min": 0.3,
-                "max": 0.8
-              }
-            },
-            {
-              "type": "minecraft:enchant_randomly"
-            }
           ]
         },
         {
@@ -173,19 +121,6 @@
             {
               "function": "minecraft:enchant_randomly"
             }
-          ],
-          "modifier": [
-            {
-              "type": "minecraft:set_damage",
-              "damage": {
-                "type": "minecraft:uniform",
-                "min": 0.3,
-                "max": 0.8
-              }
-            },
-            {
-              "type": "minecraft:enchant_randomly"
-            }
           ]
         },
         {
@@ -203,19 +138,6 @@
             },
             {
               "function": "minecraft:enchant_randomly"
-            }
-          ],
-          "modifier": [
-            {
-              "type": "minecraft:set_damage",
-              "damage": {
-                "type": "minecraft:uniform",
-                "min": 0.3,
-                "max": 0.8
-              }
-            },
-            {
-              "type": "minecraft:enchant_randomly"
             }
           ]
         }
@@ -241,15 +163,7 @@
                 "max": 2
               }
             }
-          ],
-          "modifier": {
-            "type": "minecraft:set_count",
-            "count": {
-              "type": "minecraft:uniform",
-              "min": 1,
-              "max": 2
-            }
-          }
+          ]
         },
         {
           "type": "minecraft:item",
@@ -264,15 +178,7 @@
                 "max": 4
               }
             }
-          ],
-          "modifier": {
-            "type": "minecraft:set_count",
-            "count": {
-              "type": "minecraft:uniform",
-              "min": 2,
-              "max": 4
-            }
-          }
+          ]
         },
         {
           "type": "minecraft:item",
@@ -287,15 +193,7 @@
                 "max": 2
               }
             }
-          ],
-          "modifier": {
-            "type": "minecraft:set_count",
-            "count": {
-              "type": "minecraft:uniform",
-              "min": 1,
-              "max": 2
-            }
-          }
+          ]
         },
         {
           "type": "minecraft:item",
@@ -310,15 +208,7 @@
                 "max": 3
               }
             }
-          ],
-          "modifier": {
-            "type": "minecraft:set_count",
-            "count": {
-              "type": "minecraft:uniform",
-              "min": 2,
-              "max": 3
-            }
-          }
+          ]
         },
         {
           "type": "minecraft:item",
@@ -333,15 +223,7 @@
                 "max": 8
               }
             }
-          ],
-          "modifier": {
-            "type": "minecraft:set_count",
-            "count": {
-              "type": "minecraft:uniform",
-              "min": 3,
-              "max": 8
-            }
-          }
+          ]
         },
         {
           "type": "minecraft:item",
@@ -356,15 +238,7 @@
                 "max": 3
               }
             }
-          ],
-          "modifier": {
-            "type": "minecraft:set_count",
-            "count": {
-              "type": "minecraft:uniform",
-              "min": 2,
-              "max": 3
-            }
-          }
+          ]
         },
         {
           "type": "minecraft:item",
@@ -379,15 +253,7 @@
                 "max": 12
               }
             }
-          ],
-          "modifier": {
-            "type": "minecraft:set_count",
-            "count": {
-              "type": "minecraft:uniform",
-              "min": 6,
-              "max": 12
-            }
-          }
+          ]
         },
         {
           "type": "minecraft:item",
@@ -402,15 +268,7 @@
                 "max": 3
               }
             }
-          ],
-          "modifier": {
-            "type": "minecraft:set_count",
-            "count": {
-              "type": "minecraft:uniform",
-              "min": 2,
-              "max": 3
-            }
-          }
+          ]
         },
         {
           "type": "minecraft:item",
@@ -422,12 +280,7 @@
               "count": 1,
               "add": false
             }
-          ],
-          "modifier": {
-            "type": "minecraft:set_count",
-            "count": 1,
-            "add": false
-          }
+          ]
         }
       ]
     },
