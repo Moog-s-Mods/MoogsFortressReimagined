@@ -12,7 +12,18 @@
           "1.21.9-26.3": "mfr:1_21_9/intact/towers/tower_top_1"
         },
         "processors": "mfr:pillars_brute",
-        "projection": "rigid"
+        "projection": "rigid",
+        "enhanced_terrain_adaptation": {
+          "kernel_size": 36,
+          "kernel_distance": 50,
+          "top": "carve",
+          "bottom": "carve"
+        },
+        "adaptation_area": {
+          "columns": [
+            {"x": [8, 18], "z": [8, 18]}
+          ]
+        }
       }
     },
     {
@@ -26,7 +37,18 @@
           "1.21.9-26.3": "mfr:1_21_9/towers/tower_top_2"
         },
         "processors": "mfr:pillars_brute",
-        "projection": "rigid"
+        "projection": "rigid",
+        "enhanced_terrain_adaptation": {
+          "kernel_size": 36,
+          "kernel_distance": 50,
+          "top": "carve",
+          "bottom": "carve"
+        },
+        "adaptation_area": {
+          "columns": [
+            {"x": [4, 14], "z": [4, 14]}
+          ]
+        }
       }
     }
   ]
